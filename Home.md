@@ -10,7 +10,7 @@ Arska is a microcontroller (primarily ESP32) based application for reading energ
 # Arska 
 
 ## Hardware
-1. [Introduction to Arska Hardware - ESP8266 and additional modules](https://github.com/Netgalleria/arska-node/wiki/Introduction-to-Arska-Node-Hardware)
+1. [Introduction to Arska Hardware - ESP32 and additional modules](https://github.com/Netgalleria/Arska/wiki/Introduction-to-Arska-Hardware)
 1. [Sample hardware configuration, 4 channel ESP8266-12EF relay board with optional RTC](https://github.com/Netgalleria/arska-node/wiki/Arska-Node-Hardware-Setup-With-4-channel-relay-and-optional-RTC)
 
 ## Installing and updating Arska Node software to ESP8266 microcontroller
