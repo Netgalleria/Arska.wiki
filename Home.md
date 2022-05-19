@@ -23,11 +23,11 @@ If you have a cable connection to your ESP32 microcontroller and are happy with 
 [How to build and upload Arska to ESP32 microcontroller]()
 
 ### Update Arska via OTA web interface (WiFi)
-You can update Arska over Wifi (no cable needed). 
+You can update Arska over Wifi (no cable needed).  - WILL BE UPDATED
 
 ## Configuring Arska
 
-1. [Connecting to WiFi created by Arska to fix WiFi settings]()
+1. [Connecting to WiFi created by Arska to fix WiFi settings](https://github.com/Netgalleria/Arska/wiki/Connecting-to-WiFi-created-by-Arska-Node-to-fix-WiFi-settings)
 1. [Arska Settings - Admin UI  - WILL BE UPDATED]
 1. [Sample Arska channel configuration - WILL BE UPDATED]
 1. [Energy meter configuration](https://github.com/Netgalleria/Arska/wiki/Energy-Meter-and-Inverter-configuration-Shelly-3EM,-SMA-Modbus,-Fronius-Solar-API)
