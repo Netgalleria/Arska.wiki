@@ -10,7 +10,7 @@ You can use any ESP32 development board with sufficient memory to get acquainted
 * Typically no integrated USB port - LilyGo has its own serial board connector. For initial firmware upload a UART - TTL converter (and wires) are needed. After the first upload, you can make subsequent updates with a web browser as Over The Air (OTA) Update.
 
 Tested boards
-* [LilyGo ESP32 Wrover-B 4 channel relay board, Aliexpress](https://www.aliexpress.com/item/1005003165061321.html) . The board can be connected with a separate USB serial downloader (not compatible with the newest macOS versions) so no soldering is required for basic installation.
+* [LilyGo ESP32 Wrover-B 4 channel relay board, Aliexpress](https://www.aliexpress.com/item/1005003165061321.html) . The board can be connected with a separate USB serial downloader dongle. (the USB dongle is not compatible with the newest macOS versions, Linux works, Windows should work also). No soldering is required for basic installation.
 
 
 ## Supported optional modules
