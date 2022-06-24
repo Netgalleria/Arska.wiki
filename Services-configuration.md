@@ -1,6 +1,8 @@
-# Data Sources configuration
+
 # Energy meter configuration
 Read [about energy meter configuration](/Energy-Meter-and-Inverter-configuration-Shelly-3EM,-SMA-Modbus,-Fronius-Solar-API)
+
+# Data Sources configuration
 ## Entso-E API key for price data
 Day-ahead price data is fetched from [transparency.entsoe.eu](https://transparency.entsoe.eu/), a service operated by Entso-E. Entso-E is an association of European association grid operators.
 
